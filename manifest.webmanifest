@@ -1,0 +1,19 @@
+{
+  "name": "SocialHub Monitor",
+  "short_name": "SocialHub",
+  "description": "Monitoring performa Instagram, Threads, YouTube, dan TikTok.",
+  "start_url": "./",
+  "scope": "./",
+  "display": "standalone",
+  "orientation": "portrait",
+  "background_color": "#0d1018",
+  "theme_color": "#10131d",
+  "icons": [
+    {
+      "src": "assets/icon.png",
+      "sizes": "512x512",
+      "type": "image/png",
+      "purpose": "any maskable"
+    }
+  ]
+}

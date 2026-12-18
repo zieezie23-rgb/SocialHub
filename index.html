@@ -1,0 +1,68 @@
+<!doctype html>
+<html lang="id">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+  <meta name="theme-color" content="#10131d">
+  <meta name="description" content="Dashboard monitoring Instagram, Threads, YouTube, dan TikTok.">
+  <link rel="manifest" href="manifest.webmanifest">
+  <link rel="icon" href="assets/icon.png" type="image/png">
+  <link rel="stylesheet" href="styles.css">
+  <title>SocialHub Monitor</title>
+</head>
+<body>
+  <div class="app-shell">
+    <aside class="sidebar">
+      <div class="brand"><span class="brand-mark">S</span><div><b>SocialHub</b><small>MONITOR</small></div></div>
+      <nav>
+        <a class="active" href="#overview">▦ <span>Ringkasan</span></a>
+        <a href="#platforms">◎ <span>Platform</span></a>
+        <a href="#content">▤ <span>Konten</span></a>
+        <a href="#settings">⚙ <span>Pengaturan</span></a>
+      </nav>
+      <div class="side-note"><span class="pulse"></span> PWA siap dipasang</div>
+    </aside>
+    <main>
+      <header class="topbar">
+        <div><p class="eyebrow">WORKSPACE / ANALYTICS</p><h1>Ringkasan performa</h1></div>
+        <div class="top-actions"><span class="date" id="today"></span><button id="refreshBtn" class="outline">↻ Sinkronkan</button></div>
+      </header>
+      <section class="welcome">
+        <div><p class="eyebrow light">SOCIAL MEDIA CONTROL CENTER</p><h2>Pantau semua akun,<br>di satu tempat.</h2><p class="muted-light">Hubungkan akun untuk mulai mengumpulkan statistik secara otomatis.</p></div>
+        <div class="welcome-art"><div class="orbit orbit-a"></div><div class="orbit orbit-b"></div><div class="hub">SH</div><span class="bubble ig">◎</span><span class="bubble yt">▶</span><span class="bubble tt">♪</span><span class="bubble th">@</span></div>
+      </section>
+      <section id="overview" class="metrics">
+        <article class="metric"><div class="metric-head"><span>Total pengikut</span><span class="metric-icon">♙</span></div><strong id="followers">—</strong><small id="followersHint">Menunggu koneksi akun</small></article>
+        <article class="metric"><div class="metric-head"><span>Total tayangan</span><span class="metric-icon">◉</span></div><strong id="views">—</strong><small id="viewsHint">Menunggu koneksi akun</small></article>
+        <article class="metric"><div class="metric-head"><span>Total interaksi</span><span class="metric-icon">♡</span></div><strong id="engagement">—</strong><small>Like, komentar, dan share jika tersedia</small></article>
+        <article class="metric"><div class="metric-head"><span>Akun terhubung</span><span class="metric-icon">⌁</span></div><strong id="connected">0/4</strong><small>Platform yang berhasil diotorisasi</small></article>
+      </section>
+      <section class="section" id="platforms">
+        <div class="section-title"><div><p class="eyebrow">ACCOUNT CENTER</p><h2>Platform</h2></div><span class="subtle">5 akun / platform didukung</span></div>
+        <div class="platform-grid" id="platformGrid"></div>
+      </section>
+      <section class="section two-col">
+        <article class="panel" id="content"><div class="section-title"><div><p class="eyebrow">CONTENT INTELLIGENCE</p><h2>Performa konten</h2></div><span class="tag">Terbaru</span></div>
+          <div class="empty"><div class="empty-icon">▤</div><b>Belum ada data konten</b><p>Konten akan muncul setelah akun terhubung dan API memberikan izin membaca insight.</p></div>
+        </article>
+        <article class="panel"><div class="section-title"><div><p class="eyebrow">GROWTH TRACKER</p><h2>Perkembangan akun</h2></div><span class="tag">30 hari</span></div>
+          <div class="chart-empty"><div class="chart-bars"><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i></div><p>Grafik akan terbentuk setelah sinkronisasi pertama.</p></div>
+        </article>
+      </section>
+      <section class="section panel" id="settings">
+        <div class="section-title"><div><p class="eyebrow">CONNECTION STATUS</p><h2>Status integrasi</h2></div><span class="tag">API resmi</span></div>
+        <div class="notice"><b>Keamanan akun</b><p>Login dilakukan melalui halaman resmi platform. Jangan pernah memasukkan password media sosial langsung ke SocialHub.</p></div>
+        <div class="setup-list">
+          <div><b>YouTube</b><span>Google OAuth / YouTube Data API</span><em>Memerlukan konfigurasi Google Cloud</em></div>
+          <div><b>Instagram</b><span>Instagram Graph API</span><em>Memerlukan akun profesional dan izin Meta</em></div>
+          <div><b>Threads</b><span>Threads API</span><em>Memerlukan aplikasi Meta dan izin pengguna</em></div>
+          <div><b>TikTok</b><span>TikTok for Developers</span><em>Memerlukan persetujuan scope dan akses API</em></div>
+        </div>
+      </section>
+      <footer>SocialHub Monitor <span>•</span> Dashboard pribadi · Data hanya tampil setelah sumber terhubung</footer>
+    </main>
+  </div>
+  <div class="toast" id="toast" role="status"></div>
+  <script src="app.js"></script>
+</body>
+</html>
